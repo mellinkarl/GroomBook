@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* App-wide polish */
+html, body, #root { height: 100%; }
+body {
+  @apply antialiased bg-gradient-to-br from-slate-50 to-slate-100 text-slate-800;
+}
+
+/* Simple container helpers */
+.container-page { @apply max-w-6xl mx-auto px-4; }
+.card { @apply bg-white/90 backdrop-blur shadow-sm rounded-xl border border-slate-200; }
+.card-pad { @apply p-6 sm:p-8; }
